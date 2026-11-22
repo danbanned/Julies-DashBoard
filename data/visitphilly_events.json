@@ -1,1 +1,16 @@
-[]
+[
+  {
+    "event_name": "Red, White & Blue To-Do",
+    "start_date": "2026-07-02",
+    "end_date": "2026-07-02",
+    "description": "Red, White & Blue To-Do Brings All-Day Festivities to Philly on July 2",
+    "event_url": "https://www.visitphilly.com/things-to-do/events/red-white-and-blue-to-do/",
+    "venue_name": null,
+    "street_address": null,
+    "category": null,
+    "cost": null,
+    "start_time": null,
+    "end_time": null,
+    "image_url": null
+  }
+]
