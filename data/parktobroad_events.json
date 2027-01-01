@@ -31,7 +31,7 @@
     "usedFallback": false,
     "source": "park-to-broad",
     "new_since_last": false,
-    "ingested_at": "2026-12-01T14:04:22.792Z",
+    "ingested_at": "2027-01-01T14:05:18.628Z",
     "lat": null,
     "lng": null
   },
@@ -74,7 +74,7 @@
     "usedFallback": false,
     "source": "park-to-broad",
     "new_since_last": false,
-    "ingested_at": "2026-12-01T14:04:22.792Z",
+    "ingested_at": "2027-01-01T14:05:18.628Z",
     "lat": null,
     "lng": null
   }
